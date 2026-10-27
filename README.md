@@ -184,9 +184,9 @@ A menu bar app with a transparent overlay: the edge facing your phone lights up 
 
 ### Android
 
-| Pairing | Your files | Send to |
+| Pairing | Your files | Credits and Licenses |
 |---|---|---|
-| <img src="docs/images/android-pairing.png" width="240" alt="Android pairing screen"> | <img src="docs/images/android-grid.png" width="240" alt="Android grid"> | <img src="docs/images/android-sendto.png" width="240" alt="Send to menu with the paired Mac"> |
+| <img src="docs/images/android-pairing.png" width="240" alt="Android pairing screen: Hold phone next to MacBook Pro"> | <img src="docs/images/android-grid.png" width="240" alt="Android grid with photos, notes and a PDF"> | <img src="docs/images/android-credits.png" width="240" alt="Credits and Licenses with the third-party notices"> |
 
 The same pairing, grid and drag as on the iPhone, with the **EdgeDrop**, **Photos** and **Files** tabs. Android also **receives with the app closed**, with a small notification.
 
