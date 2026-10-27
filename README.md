@@ -157,12 +157,13 @@ EdgeDrop has **no account, no servers and no analytics**. Files go directly from
 
 ## Acknowledgements
 
-The Mac, iPhone and iPad apps use only Apple frameworks. The Android app uses these open-source components:
+The Mac, iPhone and iPad apps use only Apple frameworks. The Android app uses these open-source components (full notices in the app: **Connection Settings → Credits and Licenses**):
 
 | | | License |
 |---|---|---|
 | [Android Jetpack](https://developer.android.com/jetpack) (Compose, Material 3, AndroidX) | UI and app framework | Apache 2.0 |
 | [Kotlin](https://kotlinlang.org), [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines), [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Language, concurrency, JSON | Apache 2.0 |
+| [JetBrains Annotations](https://github.com/JetBrains/java-annotations), [Guava ListenableFuture](https://github.com/google/guava), [JSpecify](https://jspecify.dev) | Used by Android Jetpack | Apache 2.0 |
 | [Bouncy Castle](https://www.bouncycastle.org) | X25519, ChaCha20-Poly1305 and HKDF on Android | MIT (Bouncy Castle License) |
 
 ## Feedback

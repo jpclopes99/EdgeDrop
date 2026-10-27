@@ -25,12 +25,13 @@ include no third-party code. The Android app includes:
 - Kotlin standard library, kotlinx.coroutines and kotlinx.serialization
   (https://github.com/Kotlin), Copyright JetBrains s.r.o. and Kotlin
   Programming Language contributors, Apache License 2.0;
+- JetBrains Java Annotations, Guava ListenableFuture and JSpecify, which
+  Android Jetpack depends on, Apache License 2.0;
 - Bouncy Castle Crypto APIs for Java (https://www.bouncycastle.org),
-  Copyright (c) 2000-2024 The Legion of the Bouncy Castle Inc.,
+  Copyright (c) 2000-2023 The Legion of the Bouncy Castle Inc.,
   Bouncy Castle License (MIT).
-The full text of the Apache License 2.0 is at
-https://www.apache.org/licenses/LICENSE-2.0 and the Bouncy Castle License at
-https://www.bouncycastle.org/about/license/.
+Their full license texts are included inside the Android app (Connection
+Settings > Credits and Licenses).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
