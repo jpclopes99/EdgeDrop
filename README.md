@@ -21,6 +21,7 @@
   - [Android](#android)
 - [First run and permissions](#first-run-and-permissions)
 - [How it works](#how-it-works)
+  - [Pairing](#pairing)
 - [The apps](#the-apps)
 - [Sending files](#sending-files)
 - [Receiving files](#receiving-files)
@@ -148,12 +149,20 @@ Each system asks for permissions the first time a feature needs them.
 | | |
 |---|---|
 | <img src="docs/images/iphone-pairing.png" width="240" alt="Pairing screen: Hold iPhone next to MacBook Pro"> | **1. Connect.** Open EdgeDrop on both devices. Hold your phone next to the other one and **press and hold Connect**. With several devices around, tap the name to pick one. |
-| <img src="docs/images/iphone-code.png" width="240" alt="Typing the six-digit code shown on the Mac"> | **2. Pair (first time only).** The other device shows a **six-digit code**; type it. The two are now paired, in both directions. Next time, Connect goes straight to your files. |
+| <img src="docs/images/mac-code.png" width="240" alt="The Mac's pairing window with the code 482 913"> | **2. Pair (first time only).** The other device shows a **six-digit code**; type it on your phone. The two are now paired, in both directions. Next time, Connect goes straight to your files. See [Pairing](#pairing). |
 | <img src="docs/images/iphone-drag.png" width="240" alt="A pile of three files dragged off the left edge of the iPhone"> | **3. Drag past the edge.** Touch and hold a card and drag it past the edge that faces the other device (or flick it). It continues onto the other screen and the file is saved there. Let go before the edge and it springs back. |
 
 <p align="center"><img src="docs/images/mac-drag.png" width="640" alt="On the Mac, the card enters from the right edge with a light bloom and a prismatic halo"></p>
 
 "Next to" is simulated: Macs have no Ultra Wideband chip, so the nearest (or only) device running EdgeDrop is picked automatically. Tell EdgeDrop which side you hold the phone on (**Left** or **Right**) and files leave through the matching edge.
+
+### Pairing
+
+| On the iPhone | On the Mac |
+|---|---|
+| <img src="docs/images/iphone-code.png" width="260" alt="The iPhone asking for the code shown on MacBook Pro, with four digits typed"> | <img src="docs/images/mac-pairing.png" width="520" alt="The Mac showing the code 482 913 near the top of the screen, with the bloom on the edge facing the iPhone"><br><br>The Mac shows a **six-digit code** near the top of the screen, with how long it's valid (2 minutes). **Cancel** stops the pairing. |
+
+The first time two devices connect, the one **receiving** shows the code and the one **sending** asks for it — iPhone → Mac above, but the same between any two devices (iPhone ↔ iPad, Android ↔ Mac…). Type it and they're paired **in both directions**, with the key kept in the Keychain on each side. A wrong code asks again with a new one (3 attempts); after that the receiving device waits a little before showing another. To pair from scratch, **Forget** the device in Paired devices.
 
 ## The apps
 
