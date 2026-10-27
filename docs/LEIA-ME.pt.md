@@ -2,24 +2,61 @@
 
 Versão curta do [README](../README.md) (que está em inglês), para leres depressa.
 
+<p align="center"><img src="images/hero.png" width="640" alt="Três ficheiros arrastados para fora da borda do iPhone, a entrar no ecrã do Mac"></p>
+
 ## O que é
 
-Arrastas um ficheiro para a borda do ecrã do telemóvel e ele **continua no ecrã do outro dispositivo**, como se fossem um só. Funciona em qualquer direção entre iPhone, iPad, Mac e Android (telemóveis e tablets). Sem conta, sem nuvem e sem internet: os dispositivos falam diretamente pela rede local, com emparelhamento por código e ligação cifrada. Está em inglês e português europeu.
+Arrastas um ficheiro para a borda do ecrã do telemóvel e ele **continua no ecrã do outro dispositivo**, como se fossem um só. Funciona em qualquer direção entre iPhone, iPad, Mac e Android (telemóveis e tablets). Sem conta, sem nuvem e sem internet: os dispositivos falam diretamente pela rede local, com emparelhamento por código e ligação cifrada. Está em inglês e em português europeu.
 
 ## Requisitos
 
-- iPhone e iPad: iOS 18 ou mais recente.
-- Mac: macOS 15 Sequoia ou mais recente.
+- Mac: macOS 15 Sequoia ou mais recente (Apple Silicon ou Intel).
+- iPhone e iPad: iOS / iPadOS 18 ou mais recente.
 - Android: Android 10 ou mais recente.
-- Wi-Fi ligado. Entre dispositivos Apple não é preciso estarem na mesma rede; com Android, os dois têm de estar na mesma rede Wi-Fi (ou no hotspot de um deles).
+- Wi-Fi ligado. Entre dispositivos Apple não é preciso estarem na mesma rede. Com Android, os dois têm de estar na **mesma rede Wi-Fi** (ou no hotspot de um deles).
 
 ## Como instalar
 
-Descarrega a app na [última versão](https://github.com/jpclopes99/EdgeDrop/releases/latest):
+Tudo está na [última versão](https://github.com/jpclopes99/EdgeDrop/releases/latest). Instala o EdgeDrop em **pelo menos dois dispositivos**: o que envia e o que recebe.
 
-- **Mac** — `EdgeDrop.zip`: descompacta e arrasta o **EdgeDrop** para Aplicações. Na primeira vez o macOS diz que não consegue verificar o programador: vai a **Definições do Sistema → Privacidade e Segurança → Abrir mesmo assim** (só uma vez). Fica na **barra de menus** (sem ícone na Dock).
-- **Android** — `EdgeDrop.apk`: abre-o no telemóvel ou tablet e permite a instalação quando o Android pedir.
-- **iPhone e iPad** — ainda não está na App Store.
+### Mac
+
+Abre o **Terminal** e cola:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/jpclopes99/EdgeDrop/main/install.sh | bash
+```
+
+- O comando descarrega a última versão, põe o EdgeDrop em Aplicações e abre-o. Para **atualizar**, corre o mesmo comando; os emparelhamentos e as definições ficam.
+- **À mão:** descarrega o `EdgeDrop.zip`, descompacta-o e arrasta o EdgeDrop para Aplicações. Na primeira vez o macOS diz que não consegue verificar o programador: vai a **Definições do Sistema → Privacidade e Segurança → Abrir mesmo assim** (só uma vez).
+- Fica na **barra de menus** (sem ícone na Dock). Quando o macOS perguntar se o EdgeDrop pode encontrar dispositivos na rede local, carrega em **Permitir**.
+- Para abrir ao iniciar sessão: **Definições do Sistema → Geral → Itens de início de sessão → +**.
+
+### iPhone e iPad
+
+O EdgeDrop não está na App Store. Instalas o `EdgeDrop.ipa` com o **[AltStore](https://altstore.io)**, que o assina com o **teu Apple ID** (grátis, sem jailbreak). Precisas de um Mac (ou PC Windows) para a primeira configuração.
+
+1. No Mac, instala e abre o **AltServer** ([altstore.io](https://altstore.io)). Fica na barra de menus.
+2. Liga o iPhone ao Mac por cabo, desbloqueia-o e toca em **Confiar**. No **Finder**, escolhe o iPhone e ativa **Mostrar este iPhone quando estiver em Wi-Fi**.
+3. No AltServer: **Install AltStore** → o teu iPhone → inicia sessão com o teu Apple ID.
+4. No iPhone: **Definições → Geral → VPN e gestão de dispositivos** → o teu Apple ID → **Confiar**. No iOS 16 ou mais recente, ativa também **Definições → Privacidade e segurança → Modo de programador** e reinicia.
+5. No iPhone, abre a [última versão](https://github.com/jpclopes99/EdgeDrop/releases/latest) no Safari e descarrega o `EdgeDrop.ipa`.
+6. Abre o **AltStore → My Apps → +** e escolhe o `EdgeDrop.ipa` em **Transferências**. O AltServer tem de estar aberto no Mac, na mesma rede Wi-Fi.
+
+- Com um Apple ID grátis, as apps **expiram ao fim de 7 dias**. O AltStore renova-as sozinho quando o iPhone e o Mac com o AltServer estão na mesma rede; também podes tocar em **My Apps → Refresh All**. Os ficheiros e os emparelhamentos não se perdem.
+- Para **atualizar**, instala o novo `EdgeDrop.ipa` da mesma maneira.
+- Um Apple ID grátis permite **3 apps** instaladas assim ao mesmo tempo (o AltStore conta como uma).
+- Alternativa sem computador (depois de uma configuração inicial): [SideStore](https://sidestore.io).
+
+### Android
+
+1. No telemóvel ou tablet, abre a [última versão](https://github.com/jpclopes99/EdgeDrop/releases/latest) no Chrome e toca em `EdgeDrop.apk`. Se o Chrome avisar, toca em **Transferir mesmo assim**.
+2. Abre o ficheiro (na notificação ou em **Ficheiros → Transferências**).
+3. Quando o Android pedir, toca em **Definições**, ativa **Permitir desta origem** e volta atrás.
+4. Toca em **Instalar**. Se o Google Play Protect avisar que o programador é desconhecido, toca em **Mais detalhes → Instalar mesmo assim**.
+5. Abre o EdgeDrop e permite as **notificações** (para receber com a app fechada) e, no separador Fotografias, as **fotos e vídeos**.
+
+Para **atualizar**, instala o novo `EdgeDrop.apk` por cima; os ficheiros e os emparelhamentos ficam.
 
 ## Como se usa
 
@@ -33,21 +70,21 @@ Descarrega a app na [última versão](https://github.com/jpclopes99/EdgeDrop/rel
 - Separadores **EdgeDrop** (ficheiros guardados na app), **Fotografias** (a fototeca, sem importar nada) e **Ficheiros** (iCloud Drive, No meu iPhone, Transferências e as pastas que escolheres).
 - **Vários de uma vez**: **Selecionar**, escolhe os ficheiros e arrasta um deles: os outros juntam-se numa pilha debaixo do dedo.
 - **Sem abrir o EdgeDrop**: em qualquer app, **Partilhar › EdgeDrop › Enviar para o Mac**.
-- O EdgeDrop **nunca apaga nada** das Fotos, dos Ficheiros ou de outras apps.
+- O EdgeDrop **nunca apaga nada** das Fotografias, dos Ficheiros ou de outras apps.
 
 ## Receber
 
-- **Mac**: o cartão entra pela borda do ecrã e o ficheiro vai para a pasta escolhida (Secretária por omissão).
-- **iPhone e iPad**: com o EdgeDrop aberto, os ficheiros chegam ao separador EdgeDrop e uma cópia vai para as Fotos ou para Ficheiros › No meu iPhone › EdgeDrop.
-- **Android**: recebe mesmo com a app fechada, com uma pequena notificação. Fotos e vídeos vão para *Pictures/EdgeDrop*, o resto para *Download/EdgeDrop*.
+- **Mac**: o cartão entra pela borda do ecrã e o ficheiro vai para a pasta escolhida (a Secretária, por omissão).
+- **iPhone e iPad**: com o EdgeDrop aberto, os ficheiros chegam ao separador EdgeDrop e uma cópia vai para as Fotografias ou para Ficheiros › No meu iPhone › EdgeDrop.
+- **Android**: recebe mesmo com a app fechada, com uma pequena notificação. As fotos e os vídeos vão para *Pictures/EdgeDrop*, o resto para *Download/EdgeDrop*.
 
 ## Privacidade e segurança
 
-Sem conta, sem servidores e sem estatísticas de utilização. Os ficheiros vão diretamente de um dispositivo para o outro pela rede local. O emparelhamento usa um código de seis dígitos; a chave fica no Porta-chaves (no Android, cifrada com uma chave do Android Keystore). Todas as ligações são autenticadas e cifradas (ChaCha20-Poly1305) e cada ficheiro recebido é verificado com SHA-256.
+Sem conta, sem servidores e sem estatísticas de utilização. Os ficheiros vão diretamente de um dispositivo para o outro pela rede local, nunca pela internet. O emparelhamento usa um código de seis dígitos; a chave fica no Porta-chaves (no Android, cifrada com uma chave do Android Keystore). Todas as ligações são autenticadas e cifradas (ChaCha20-Poly1305) e cada ficheiro recebido é verificado com SHA-256.
 
 ## Créditos
 
-As apps de Mac, iPhone e iPad usam só frameworks da Apple. A app Android usa Android Jetpack, Kotlin e kotlinx (Apache 2.0) e Bouncy Castle (MIT).
+As apps de Mac, iPhone e iPad usam só frameworks da Apple. A app Android usa Android Jetpack, Kotlin, kotlinx, JetBrains Annotations, Guava e JSpecify (Apache 2.0) e Bouncy Castle (MIT). Os textos completos estão na app: **Definições de ligação → Créditos e licenças**.
 
 ## Sugestões e problemas
 
