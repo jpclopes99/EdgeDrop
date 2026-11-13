@@ -90,6 +90,10 @@ Claro ou escuro: por omissão segue o sistema (**Automático**), mas cada dispos
 - **iPhone e iPad**: com o EdgeDrop aberto, os ficheiros chegam ao separador EdgeDrop e uma cópia vai para as Fotografias ou para Ficheiros › No meu iPhone › EdgeDrop.
 - **Android**: recebe mesmo com a app fechada, com uma pequena notificação. As fotos e os vídeos vão para *Pictures/EdgeDrop*, o resto para *Download/EdgeDrop*.
 
+## Lagoon
+
+No Mac, o EdgeDrop funciona com a [Lagoon](https://github.com/jpclopes99/Lagoon), a Dynamic Island grátis para o notch, através do plugin EdgeDrop: larga ficheiros no notch para os enviar ao telemóvel ligado, vê na ilha o envio e os ficheiros que chegam, e troca de dispositivo na Lagoon EdgeDrop. As duas apps falam só no teu Mac, nunca pela rede. Precisa do EdgeDrop 1.2 ou mais recente.
+
 ## Privacidade e segurança
 
 Sem conta, sem servidores e sem estatísticas de utilização. Os ficheiros vão diretamente de um dispositivo para o outro pela rede local, nunca pela internet. O emparelhamento usa um código de seis dígitos; a chave fica no Porta-chaves (no Android, cifrada com uma chave do Android Keystore). Todas as ligações são autenticadas e cifradas (ChaCha20-Poly1305) e cada ficheiro recebido é verificado com SHA-256.

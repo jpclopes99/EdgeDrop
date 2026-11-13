@@ -27,6 +27,7 @@
 - [Light and dark](#light-and-dark)
 - [Sending files](#sending-files)
 - [Receiving files](#receiving-files)
+- [Lagoon](#lagoon)
 - [Settings](#settings)
 - [Language](#language)
 - [Privacy](#privacy)
@@ -246,6 +247,18 @@ EdgeDrop follows your system's light or dark mode by default (**Automatic**), an
 | **Android** | The **EdgeDrop** tab, plus *Pictures/EdgeDrop* (photos and videos) or *Download/EdgeDrop*. Even with EdgeDrop closed |
 
 Cards come in through the edge facing the sender, settle with a progress ring and land, with a message saying who sent them.
+
+## Lagoon
+
+<p><img src="docs/images/lagoon.png" width="512" alt="EdgeDrop in Lagoon, on the Mac notch"></p>
+
+On the Mac, EdgeDrop works with [Lagoon](https://github.com/jpclopes99/Lagoon), a free Dynamic Island for the notch, through its EdgeDrop plugin:
+
+- **Drop files on the notch** and choose the device tile to send them to the phone or tablet EdgeDrop is connected to.
+- **On the island**: files being sent, and a notice with **Open** and **Show** when files arrive.
+- **EdgeDrop Lagoon**: switch device with one click and see the files received on the Mac.
+
+The two apps talk only on your Mac (a private state file and `edgedrop://` links), never over the network. Needs EdgeDrop 1.2 or later.
 
 ## Settings
 
