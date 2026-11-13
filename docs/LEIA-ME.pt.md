@@ -72,6 +72,14 @@ Para **atualizar**, instala o novo `EdgeDrop.apk` por cima; os ficheiros e os em
 - **Sem abrir o EdgeDrop**: em qualquer app, **Partilhar › EdgeDrop › Enviar para o Mac**.
 - O EdgeDrop **nunca apaga nada** das Fotografias, dos Ficheiros ou de outras apps.
 
+## Animações
+
+Cada dispositivo escolhe como os ficheiros saem e chegam ao seu ecrã: **Luz** (a de origem), **Portal**, **Néon**, **Onda**, **Simples**, **Partículas**, **Buraco negro**, **Avião de papel** ou **Holograma**. No iPhone, iPad e Android, em **Definições de ligação → Animação**; no Mac, em **Animação** no menu do EdgeDrop (**Testar animação** mostra-a sem outro dispositivo).
+
+## Aparência
+
+Claro ou escuro: por omissão segue o sistema (**Automático**), mas cada dispositivo pode fixar **Claro** ou **Escuro**. No iPhone, iPad e Android, em **Definições de ligação → Aparência**; no Mac, em **Aparência** no menu do EdgeDrop.
+
 ## Receber
 
 - **Mac**: o cartão entra pela borda do ecrã e o ficheiro vai para a pasta escolhida (a Secretária, por omissão).

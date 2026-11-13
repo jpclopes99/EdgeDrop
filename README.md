@@ -23,6 +23,7 @@
 - [How it works](#how-it-works)
   - [Pairing](#pairing)
 - [The apps](#the-apps)
+- [Animations](#animations)
 - [Sending files](#sending-files)
 - [Receiving files](#receiving-files)
 - [Settings](#settings)
@@ -47,6 +48,8 @@ Hold your phone next to your Mac, drag a photo to the edge of the phone's screen
 - **Paired and encrypted**: a six-digit code the first time, then every connection is authenticated and encrypted.
 - Drag one file or a **pile** of up to 500, from the app, your **Photos** or your **Files**.
 - **Share › EdgeDrop** from any app sends straight to your other device.
+- **9 animations** to choose from, from a white bloom to a black hole or a paper plane.
+- **Light and dark**: follows the system, or pick one on each device.
 - In **English** and **European Portuguese**.
 
 ## Requirements
@@ -190,6 +193,30 @@ A menu bar app with a transparent overlay: the edge facing your phone lights up 
 
 The same pairing, grid and drag as on the iPhone, with the **EdgeDrop**, **Photos** and **Files** tabs. Android also **receives with the app closed**, with a small notification.
 
+## Animations
+
+<p align="center"><img src="docs/images/animations.png" width="660" alt="The nine animations on the Mac: Bloom, Portal, Neon, Wave, Simple, Particles, Black Hole, Paper Plane and Hologram"></p>
+
+Choose how files leave and arrive on each screen. Every device has its own choice, used both when it sends and when it receives, so your Mac can play a portal while your phone flies paper planes.
+
+| Animation | Leaving and arriving | Landing |
+|---|---|---|
+| **Bloom** (default) | A white bloom with a rainbow halo on the edge | Shrinks and fades |
+| **Portal** | A spinning ring of colour opens on the edge; the card grows out of it | Spins away into a point |
+| **Neon** | Pink and violet glow, a neon tube along the edge, a glowing card | A quick pop |
+| **Wave** | Ripples spread from the edge, like water | A ripple spreads from the card |
+| **Simple** | No light at all: the card just slides | Fades |
+| **Particles** | The card crumbles into glowing squares at the edge and comes back together on the other screen | Crumbles away |
+| **Black Hole** | A dark vortex with a hot ring pulls the card in, spinning; the other screen spits it out | Spirals into nothing |
+| **Paper Plane** | Wind streaks blow towards the edge; the card folds into a paper plane and unfolds on arrival | Folds and flies off the top |
+| **Hologram** | A cyan projector beam and scan lines; the card turns into a flickering hologram | Collapses into a line |
+
+Where to choose it:
+
+- **iPhone and iPad** — device button › **Connection Settings…** › **Animation**.
+- **Android** — device button › **Connection Settings…** › **Animation**.
+- **Mac** — **Animation** in the EdgeDrop menu. **Test Animation** plays it without another device.
+
 ## Sending files
 
 - **One file**: drag its card past the edge, or tap its name (or **…**) › **Send to Mac**.
@@ -213,7 +240,7 @@ Cards come in through the edge facing the sender, settle with a progress ring an
 
 | Android | |
 |---|---|
-| <img src="docs/images/android-settings.png" width="260" alt="Connection settings on Android"> | **iPhone, iPad and Android** — the device button › **Connection Settings…**: where files go and come from, *After sending*, language, **Paired devices** (with **Forget**, which the other device also follows) and **Receiving** (on/off, which side the sender is on, also save to Photos/Files; on Android also *Receive with EdgeDrop closed* and *Show over other apps*), and **Credits and Licenses**.<br><br>**Mac** — the menu bar menu: **iPhone/iPad is on the** Left / Right, **Save to**, **Name**, **Language**, **Display** (which screen shows the overlay), **Send to**, **Send Files…**, **Test Animation**, **Recently received** and **Paired devices**. |
+| <img src="docs/images/android-settings.png" width="260" alt="Connection settings on Android"> | **iPhone, iPad and Android** — the device button › **Connection Settings…**: where files go and come from, *After sending*, **Animation**, **Appearance** (Automatic, Light or Dark), language, **Paired devices** (with **Forget**, which the other device also follows) and **Receiving** (on/off, which side the sender is on, also save to Photos/Files; on Android also *Receive with EdgeDrop closed* and *Show over other apps*), and **Credits and Licenses**.<br><br>**Mac** — the menu bar menu: **iPhone/iPad is on the** Left / Right, **Save to**, **Name**, **Appearance** (Automatic, Light or Dark), **Language**, **Animation**, **Display** (which screen shows the overlay), **Send to**, **Send Files…**, **Test Animation**, **Recently received** and **Paired devices**. |
 
 ## Language
 
