@@ -74,9 +74,13 @@ Para **atualizar**, instala o novo `EdgeDrop.apk` por cima; os ficheiros e os em
 
 ## Animações
 
+<p align="center"><img src="images/animations.png" width="620" alt="As nove animações no Mac: Luz, Portal, Néon, Onda, Simples, Partículas, Buraco negro, Avião de papel e Holograma"></p>
+
 Cada dispositivo escolhe como os ficheiros saem e chegam ao seu ecrã: **Luz** (a de origem), **Portal**, **Néon**, **Onda**, **Simples**, **Partículas**, **Buraco negro**, **Avião de papel** ou **Holograma**. No iPhone, iPad e Android, em **Definições de ligação → Animação**; no Mac, em **Animação** no menu do EdgeDrop (**Testar animação** mostra-a sem outro dispositivo).
 
 ## Aparência
+
+<p align="center"><img src="images/appearance.png" width="700" alt="O EdgeDrop em claro e em escuro: iPhone à esquerda, Android à direita"></p>
 
 Claro ou escuro: por omissão segue o sistema (**Automático**), mas cada dispositivo pode fixar **Claro** ou **Escuro**. No iPhone, iPad e Android, em **Definições de ligação → Aparência**; no Mac, em **Aparência** no menu do EdgeDrop.
 

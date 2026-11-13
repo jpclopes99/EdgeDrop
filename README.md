@@ -24,6 +24,7 @@
   - [Pairing](#pairing)
 - [The apps](#the-apps)
 - [Animations](#animations)
+- [Light and dark](#light-and-dark)
 - [Sending files](#sending-files)
 - [Receiving files](#receiving-files)
 - [Settings](#settings)
@@ -216,6 +217,16 @@ Where to choose it:
 - **iPhone and iPad** — device button › **Connection Settings…** › **Animation**.
 - **Android** — device button › **Connection Settings…** › **Animation**.
 - **Mac** — **Animation** in the EdgeDrop menu. **Test Animation** plays it without another device.
+
+## Light and dark
+
+<p align="center"><img src="docs/images/appearance.png" width="760" alt="EdgeDrop in light and in dark: iPhone on the left, Android on the right"></p>
+
+EdgeDrop follows your system's light or dark mode by default (**Automatic**), and changes with it. Each device can also keep **Light** or **Dark** whatever the system uses. The animations look the same in both.
+
+- **iPhone and iPad** — device button › **Connection Settings…** › **Appearance**. *Share › EdgeDrop* uses the same choice.
+- **Android** — device button › **Connection Settings…** › **Appearance**. The status bar icons follow too.
+- **Mac** — **Appearance** in the EdgeDrop menu: the menu and the pairing window.
 
 ## Sending files
 
