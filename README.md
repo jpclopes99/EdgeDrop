@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Drag a file off the edge of one screen and onto the next.</b><br>
-  iPhone, iPad, Mac and Android — as if they were one display. Free, local and encrypted.
+  iPhone, iPad, Mac, Windows and Android — as if they were one display. Free, local and encrypted.
 </p>
 
 <p align="center"><img src="docs/images/hero.png" width="720" alt="Three files dragged off the left edge of an iPhone, entering the Mac's screen from its right edge"></p>
@@ -17,6 +17,7 @@
 - [Requirements](#requirements)
 - [Install](#install)
   - [Mac](#mac)
+  - [Windows](#windows)
   - [iPhone and iPad](#iphone-and-ipad)
   - [Android](#android)
 - [First run and permissions](#first-run-and-permissions)
@@ -44,8 +45,8 @@
 
 Hold your phone next to your Mac, drag a photo to the edge of the phone's screen, and it **keeps moving on the Mac**: it enters from the matching edge, at the same physical size, with a light bloom and a prismatic halo. Let go and the file is saved there.
 
-- **Free**, with native apps for **iPhone, iPad, Mac and Android** (Swift and SwiftUI on Apple devices, Kotlin and Jetpack Compose on Android).
-- Works in **any direction**: iPhone → Mac, Mac → iPad, Android → iPhone, phone ↔ tablet…
+- **Free**, with native apps for **iPhone, iPad, Mac, Windows and Android** (Swift and SwiftUI on Apple devices, Kotlin and Jetpack Compose on Android, C# and Avalonia on Windows).
+- Works in **any direction**: iPhone → Mac, Mac → iPad, Android → iPhone, Windows ↔ Mac, phone ↔ tablet…
 - **No account, no cloud, no internet**: devices talk directly over the local network.
 - **Paired and encrypted**: a six-digit code the first time, then every connection is authenticated and encrypted.
 - Drag one file or a **pile** of up to 500, from the app, your **Photos** or your **Files**.
@@ -59,9 +60,10 @@ Hold your phone next to your Mac, drag a photo to the edge of the phone's screen
 | | |
 |---|---|
 | Mac | macOS 15 Sequoia or later, Apple Silicon or Intel |
+| Windows | Windows 10 (version 1809) or Windows 11, 64-bit (Intel/AMD or ARM) |
 | iPhone and iPad | iOS / iPadOS 18 or later |
 | Android | Android 10 or later, phone or tablet |
-| Network | Wi-Fi turned on. Between Apple devices no shared network is needed (they use peer-to-peer Wi-Fi). With an Android device, both must be on the **same Wi-Fi** network (or one's hotspot) |
+| Network | Wi-Fi turned on. Between Apple devices no shared network is needed (they use peer-to-peer Wi-Fi). With an Android device or a Windows PC, both must be on the **same network** (Wi-Fi or cable, or one's hotspot) |
 
 ## Install
 
@@ -70,6 +72,7 @@ Every download is in the [latest release](https://github.com/jpclopes99/EdgeDrop
 | Device | File | How |
 |---|---|---|
 | Mac | `EdgeDrop.zip` | One Terminal command, or by hand — [Mac](#mac) |
+| Windows | `EdgeDrop-windows-x64.exe` (or `-arm64.exe`) | Open it, nothing to install — [Windows](#windows) |
 | iPhone and iPad | `EdgeDrop.ipa` | With AltStore, using your own Apple ID — [iPhone and iPad](#iphone-and-ipad) |
 | Android | `EdgeDrop.apk` | Open it on the phone or tablet — [Android](#android) |
 
@@ -97,6 +100,17 @@ It downloads the latest version, puts **EdgeDrop** in your Applications folder a
 - When macOS asks whether **EdgeDrop can find devices on your local network**, click **Allow**. Without it, your other devices can't see the Mac.
 - To start it at login: **System Settings › General › Login Items › +** and pick EdgeDrop.
 - **Uninstall**: choose **Quit** in the EdgeDrop menu and move EdgeDrop from Applications to the Trash.
+
+### Windows
+
+1. Download `EdgeDrop-windows-x64.exe` from the [latest release](https://github.com/jpclopes99/EdgeDrop/releases/latest) (`EdgeDrop-windows-arm64.exe` if your PC has an ARM processor, such as Snapdragon). Put it in a folder where it can stay, for example *Documents*: it's the whole app, there is no installer.
+2. Open it. The app isn't signed with a paid certificate, so the first time **Windows protected your PC** appears: click **More info › Run anyway**.
+3. When the **Windows firewall** asks, allow EdgeDrop on **private networks**. Without it, your other devices can't send to the PC. The network must be set as private: **Settings › Network & internet › (your network) › Private network**.
+
+- EdgeDrop lives in the **notification area**, next to the clock (it may be behind the **^** arrow). Click its icon to open the window.
+- To start it with Windows, turn on **Start with Windows** in that window.
+- **Update**: choose **Quit EdgeDrop**, and replace the file with the new one. Your pairings and settings are kept.
+- **Uninstall**: turn off **Start with Windows**, choose **Quit EdgeDrop** and delete the file. Settings are in `%APPDATA%\EdgeDrop`.
 
 ### iPhone and iPad
 
@@ -144,6 +158,7 @@ Each system asks for permissions the first time a feature needs them.
 |---|---|---|
 | **Local Network** | Mac, iPhone, iPad | Finding your other devices and sending files. **Required** |
 | **Desktop / Documents / Downloads folder** | Mac | Saving received files where you choose (the Desktop by default) |
+| **Firewall, private networks** | Windows | Being found and receiving files. **Required** to receive |
 | **Photos** | iPhone, iPad | The Photos tab (full or limited access) and saving received photos to your library |
 | **Photos and videos** | Android | The Photos tab |
 | **Notifications** | Android | Receiving with EdgeDrop closed |
@@ -187,6 +202,10 @@ Three tabs: **EdgeDrop** (files kept in the app), **Photos** (your library, show
 
 A menu bar app with a transparent overlay: the edge facing your phone lights up when it connects, cards enter from that edge following your finger, settle, and land in your save folder. The Mac sends too: pick a device in **Send to**, then drag files from the Finder to the glowing strip at that edge of the screen.
 
+### Windows
+
+An app in the notification area that does what the Mac app does: cards enter from the edge facing the sender, over whatever is on the screen, and land in your save folder. To send, pick a device in **Send to**, then drag files or folders from Explorer to that edge of the screen, or use **Send Files…**.
+
 ### Android
 
 | Pairing | Your files | Credits and Licenses |
@@ -218,6 +237,7 @@ Where to choose it:
 - **iPhone and iPad** — device button › **Connection Settings…** › **Animation**.
 - **Android** — device button › **Connection Settings…** › **Animation**.
 - **Mac** — **Animation** in the EdgeDrop menu. **Test Animation** plays it without another device.
+- **Windows** — **Animation** in the EdgeDrop window, with **Test Animation** too.
 
 ## Light and dark
 
@@ -228,10 +248,11 @@ EdgeDrop follows your system's light or dark mode by default (**Automatic**), an
 - **iPhone and iPad** — device button › **Connection Settings…** › **Appearance**. *Share › EdgeDrop* uses the same choice.
 - **Android** — device button › **Connection Settings…** › **Appearance**. The status bar icons follow too.
 - **Mac** — **Appearance** in the EdgeDrop menu: the menu and the pairing window.
+- **Windows** — **Appearance** in the EdgeDrop window.
 
 ## Sending files
 
-- **One file**: drag its card past the edge, or tap its name (or **…**) › **Send to Mac**.
+- **One file**: drag its card past the edge, or tap its name (or **…**) › **Send to Mac** (or the name of the other device).
 - **Several at once**: tap **Select**, pick the files, then touch and hold one of them — the others fly over and stack into a pile under your finger, with the number on top. Drag the pile to the edge, or tap the paper plane in the selection bar. Up to 500 files; if one fails, the others still go.
 - **Folders** (Files tab): touch and hold a folder to drag the whole folder, subfolders included.
 - **From any app**: **Share › EdgeDrop › Send to Mac** sends straight to the paired device, with the same animation, without opening EdgeDrop. **Share › EdgeDrop › Add to EdgeDrop** keeps a copy in the EdgeDrop tab.
@@ -243,6 +264,7 @@ EdgeDrop follows your system's light or dark mode by default (**Automatic**), an
 | Device | Where files go |
 |---|---|
 | **Mac** | Your save folder (the Desktop by default). Folders are unpacked. Files get the macOS *quarantine* attribute, like downloads |
+| **Windows** | Your save folder (the Desktop by default). Folders are unpacked. Files are marked as coming from another device, like downloads |
 | **iPhone and iPad** | The **EdgeDrop** tab, plus a copy in **Photos** (photos and videos) or **Files › On My iPhone › EdgeDrop** (everything else). Only while EdgeDrop is open |
 | **Android** | The **EdgeDrop** tab, plus *Pictures/EdgeDrop* (photos and videos) or *Download/EdgeDrop*. Even with EdgeDrop closed |
 
@@ -264,7 +286,7 @@ The two apps talk only on your Mac (a private state file and `edgedrop://` links
 
 | Android | |
 |---|---|
-| <img src="docs/images/android-settings.png" width="260" alt="Connection settings on Android"> | **iPhone, iPad and Android** — the device button › **Connection Settings…**: where files go and come from, *After sending*, **Animation**, **Appearance** (Automatic, Light or Dark), language, **Paired devices** (with **Forget**, which the other device also follows) and **Receiving** (on/off, which side the sender is on, also save to Photos/Files; on Android also *Receive with EdgeDrop closed* and *Show over other apps*), and **Credits and Licenses**.<br><br>**Mac** — the menu bar menu: **iPhone/iPad is on the** Left / Right, **Save to**, **Name**, **Appearance** (Automatic, Light or Dark), **Language**, **Animation**, **Display** (which screen shows the overlay), **Send to**, **Send Files…**, **Test Animation**, **Recently received** and **Paired devices**. |
+| <img src="docs/images/android-settings.png" width="260" alt="Connection settings on Android"> | **iPhone, iPad and Android** — the device button › **Connection Settings…**: where files go and come from, *After sending*, **Animation**, **Appearance** (Automatic, Light or Dark), language, **Paired devices** (with **Forget**, which the other device also follows) and **Receiving** (on/off, which side the sender is on, also save to Photos/Files; on Android also *Receive with EdgeDrop closed* and *Show over other apps*), and **Credits and Licenses**.<br><br>**Mac** — the menu bar menu: **Devices are on the** Left / Right, **Save to**, **Name**, **Appearance** (Automatic, Light or Dark), **Language**, **Animation**, **Display** (which screen shows the overlay), **Send to**, **Send Files…**, **Test Animation**, **Recently received** and **Paired devices**.<br><br>**Windows** — the window that opens from the notification area icon: the same settings, and **Start with Windows**. |
 
 ## Language
 
@@ -272,6 +294,7 @@ EdgeDrop follows the system language (English or European Portuguese). To choose
 
 - **iPhone and iPad** — the globe button on the pairing screen, or **Language** in Connection Settings.
 - **Mac** — **Language** in the EdgeDrop menu (EdgeDrop restarts to apply it).
+- **Windows** — **Language** in the EdgeDrop window.
 - **Android** — the globe button or **Language** in Connection Settings (Android 13 or later).
 
 ## Privacy
@@ -283,7 +306,7 @@ EdgeDrop has **no account, no servers and no analytics**. Files go directly from
 | Finding devices, pairing and sending files | Only your own devices, on your local network (Bonjour/DNS-SD and TCP; peer-to-peer Wi-Fi between Apple devices) |
 | Installing and updating (Mac) | GitHub, to download the latest release |
 
-Pairing keys are stored in the **Keychain** (on Android, encrypted with a key kept in the Android Keystore).
+Pairing keys are stored in the **Keychain** (on Android, encrypted with a key kept in the Android Keystore; on Windows, encrypted for your user account with DPAPI).
 
 ## Security
 
@@ -293,18 +316,21 @@ Pairing keys are stored in the **Keychain** (on Android, encrypted with a key ke
 
 ## Troubleshooting
 
-- **"Looking for devices…" forever** — make sure EdgeDrop is open on the other device and **Local Network** access is allowed (Mac: *System Settings › Privacy & Security › Local Network*; iPhone: *Settings › Apps › EdgeDrop*). Wi-Fi must be on. With Android, both devices must be on the same Wi-Fi; guest and corporate networks often block devices from seeing each other.
+- **"Looking for devices…" forever** — make sure EdgeDrop is open on the other device and **Local Network** access is allowed (Mac: *System Settings › Privacy & Security › Local Network*; iPhone: *Settings › Apps › EdgeDrop*). Wi-Fi must be on. With Android or Windows, both devices must be on the same network; guest and corporate networks often block devices from seeing each other.
 - **"That code didn't match"** — type the code shown right now on the other device; each attempt uses a new code.
 - **Pair again from scratch** — **Forget** the device in Paired devices (on either side; if they're connected, the other forgets too), then press and hold Connect.
 - **The iPhone doesn't receive** — iOS only lets EdgeDrop receive while it's open, in the foreground.
 - **EdgeDrop won't open on the iPhone** — its 7-day signature expired: open AltStore › **My Apps** › **Refresh All** (AltServer running on the Mac, same Wi-Fi).
 - **macOS says EdgeDrop can't be opened** — install it with the Terminal command above, or use **Open Anyway** in *System Settings › Privacy & Security*.
+- **The Windows PC doesn't appear on other devices** — allow EdgeDrop in *Windows Security › Firewall & network protection › Allow an app through firewall* (private networks), and check that the network is set as private.
+- **Windows: nothing happens when dragging from an app** — Windows doesn't let a normal app receive files dragged from one running **as administrator**. Drag from Explorer.
 - **Android: "App not installed"** — an older EdgeDrop signed with a different key is installed; uninstall it first.
 
 ## Limitations
 
 - iPhones and iPads receive only while EdgeDrop is open. Android receives with the app closed.
-- Android has no Apple peer-to-peer Wi-Fi: with an Android device, both need the same Wi-Fi network or a hotspot.
+- Android and Windows have no Apple peer-to-peer Wi-Fi: with one of them, both devices need the same network or a hotspot.
+- On Windows, cards don't show over games and videos in exclusive full screen (the files still arrive).
 - The files of a pile are sent one after the other, not in parallel.
 - On Android, cards drawn over other apps are slightly translucent (Android only lets touches through overlays that are at most 80% opaque).
 - Files shared with *Add to EdgeDrop* appear the next time you open the app.
@@ -320,6 +346,16 @@ The Mac, iPhone and iPad apps use only Apple frameworks. The Android app uses th
 | [JetBrains Annotations](https://github.com/JetBrains/java-annotations), [Guava ListenableFuture](https://github.com/google/guava), [JSpecify](https://jspecify.dev) | Used by Android Jetpack | Apache 2.0 |
 | [Bouncy Castle](https://www.bouncycastle.org) | X25519, ChaCha20-Poly1305 and HKDF on Android | MIT (Bouncy Castle License) |
 
+The Windows app uses these (full notices in the app: **Licenses**):
+
+| | | License |
+|---|---|---|
+| [.NET](https://dotnet.microsoft.com) | Runtime and libraries | MIT |
+| [Avalonia](https://avaloniaui.net) | Windows and controls | MIT |
+| [SkiaSharp](https://github.com/mono/SkiaSharp) and [Skia](https://skia.org) | Drawing | MIT, BSD 3-Clause |
+| [ANGLE](https://chromium.googlesource.com/angle/angle) | Graphics driver layer used by Avalonia | BSD 3-Clause |
+| [Bouncy Castle](https://www.bouncycastle.org/csharp/) | X25519, and ChaCha20-Poly1305 on older Windows versions | MIT (Bouncy Castle License) |
+
 iPhone and iPad installs use [AltStore](https://altstore.io), a separate app by its own developers.
 
 ## Feedback
@@ -328,4 +364,4 @@ Found a bug or have an idea? **[Open an issue](https://github.com/jpclopes99/Edg
 
 ## License
 
-**All rights reserved.** EdgeDrop is free to download, install and use on your own devices, but it is **not open source**: the source code is not published, and you may not copy, modify or redistribute the app without the author's written permission. See [LICENSE](LICENSE) for the full terms. Third-party components are not covered by it and keep their own licenses: Android Jetpack, Kotlin and kotlinx, JetBrains Annotations, Guava and JSpecify (Apache 2.0) and Bouncy Castle (MIT). See [Acknowledgements](#acknowledgements).
+**All rights reserved.** EdgeDrop is free to download, install and use on your own devices, but it is **not open source**: the source code is not published, and you may not copy, modify or redistribute the app without the author's written permission. See [LICENSE](LICENSE) for the full terms. Third-party components are not covered by it and keep their own licenses: Android Jetpack, Kotlin and kotlinx, JetBrains Annotations, Guava and JSpecify (Apache 2.0), Bouncy Castle, .NET, Avalonia and SkiaSharp (MIT), Skia and ANGLE (BSD). See [Acknowledgements](#acknowledgements).

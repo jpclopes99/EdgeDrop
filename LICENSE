@@ -5,8 +5,8 @@ This software and its source code are the property of the author. EdgeDrop is
 free to use, but it is NOT open source: the source code is not published.
 
 You MAY:
-- download, install and use EdgeDrop on your own devices (Mac, iPhone, iPad,
-  Android), free of charge, using the official releases, including
+- download, install and use EdgeDrop on your own devices (Mac, Windows,
+  iPhone, iPad, Android), free of charge, using the official releases, including
   installing the iPhone and iPad app with AltStore or SideStore, which sign
   it with your own Apple ID;
 - open issues on GitHub to report problems or suggest new features.
@@ -34,6 +34,16 @@ include no third-party code. The Android app includes:
   Bouncy Castle License (MIT).
 Their full license texts are included inside the Android app (Connection
 Settings > Credits and Licenses).
+The Windows app includes:
+- .NET (https://dotnet.microsoft.com), MIT License;
+- Avalonia (https://avaloniaui.net), MIT License;
+- SkiaSharp (https://github.com/mono/SkiaSharp), MIT License, with Skia
+  (https://skia.org), BSD 3-Clause License;
+- ANGLE, Copyright The ANGLE Project Authors, BSD 3-Clause License;
+- Bouncy Castle for .NET (https://www.bouncycastle.org), The Legion of the
+  Bouncy Castle Inc., Bouncy Castle License (MIT).
+Their copyright notices and full license texts are included inside the
+Windows app (Licenses).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

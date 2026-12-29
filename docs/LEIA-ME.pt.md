@@ -6,14 +6,15 @@ Versão curta do [README](../README.md) (que está em inglês), para leres depre
 
 ## O que é
 
-Arrastas um ficheiro para a borda do ecrã do telemóvel e ele **continua no ecrã do outro dispositivo**, como se fossem um só. Funciona em qualquer direção entre iPhone, iPad, Mac e Android (telemóveis e tablets). Sem conta, sem nuvem e sem internet: os dispositivos falam diretamente pela rede local, com emparelhamento por código e ligação cifrada. Está em inglês e em português europeu.
+Arrastas um ficheiro para a borda do ecrã do telemóvel e ele **continua no ecrã do outro dispositivo**, como se fossem um só. Funciona em qualquer direção entre iPhone, iPad, Mac, Windows e Android (telemóveis e tablets). Sem conta, sem nuvem e sem internet: os dispositivos falam diretamente pela rede local, com emparelhamento por código e ligação cifrada. Está em inglês e em português europeu.
 
 ## Requisitos
 
 - Mac: macOS 15 Sequoia ou mais recente (Apple Silicon ou Intel).
+- Windows: Windows 10 (versão 1809) ou Windows 11, de 64 bits (Intel/AMD ou ARM).
 - iPhone e iPad: iOS / iPadOS 18 ou mais recente.
 - Android: Android 10 ou mais recente.
-- Wi-Fi ligado. Entre dispositivos Apple não é preciso estarem na mesma rede. Com Android, os dois têm de estar na **mesma rede Wi-Fi** (ou no hotspot de um deles).
+- Wi-Fi ligado. Entre dispositivos Apple não é preciso estarem na mesma rede. Com Android ou Windows, os dois têm de estar na **mesma rede** (Wi-Fi ou cabo, ou no hotspot de um deles).
 
 ## Como instalar
 
@@ -31,6 +32,16 @@ curl -fsSL https://raw.githubusercontent.com/jpclopes99/EdgeDrop/main/install.sh
 - **À mão:** descarrega o `EdgeDrop.zip`, descompacta-o e arrasta o EdgeDrop para Aplicações. Na primeira vez o macOS diz que não consegue verificar o programador: vai a **Definições do Sistema → Privacidade e Segurança → Abrir mesmo assim** (só uma vez).
 - Fica na **barra de menus** (sem ícone na Dock). Quando o macOS perguntar se o EdgeDrop pode encontrar dispositivos na rede local, carrega em **Permitir**.
 - Para abrir ao iniciar sessão: **Definições do Sistema → Geral → Itens de início de sessão → +**.
+
+### Windows
+
+1. Descarrega o `EdgeDrop-windows-x64.exe` da [última versão](https://github.com/jpclopes99/EdgeDrop/releases/latest) (o `EdgeDrop-windows-arm64.exe` se o PC tiver processador ARM, como o Snapdragon). Guarda-o numa pasta onde possa ficar, por exemplo *Documentos*: é a app inteira, não há instalador.
+2. Abre-o. A app não está assinada com um certificado pago, por isso na primeira vez aparece **O Windows protegeu o seu PC**: carrega em **Mais informações → Executar mesmo assim**.
+3. Quando a **firewall do Windows** perguntar, permite o EdgeDrop em **redes privadas**. Sem isso, os outros dispositivos não conseguem enviar para o PC. A rede tem de estar definida como privada: **Definições → Rede e Internet → (a tua rede) → Rede privada**.
+
+- Fica na **área de notificação**, junto ao relógio (pode estar atrás da seta **^**). Carrega no ícone para abrir a janela.
+- Para abrir com o Windows, ativa **Iniciar com o Windows** nessa janela.
+- Para **atualizar**: **Sair do EdgeDrop** e troca o ficheiro pelo novo. Os emparelhamentos e as definições ficam.
 
 ### iPhone e iPad
 
@@ -87,6 +98,7 @@ Claro ou escuro: por omissão segue o sistema (**Automático**), mas cada dispos
 ## Receber
 
 - **Mac**: o cartão entra pela borda do ecrã e o ficheiro vai para a pasta escolhida (a Secretária, por omissão).
+- **Windows**: tal como no Mac. Para enviar, escolhe o dispositivo em **Enviar para** e arrasta os ficheiros do Explorador até essa borda do ecrã, ou usa **Enviar ficheiros…**.
 - **iPhone e iPad**: com o EdgeDrop aberto, os ficheiros chegam ao separador EdgeDrop e uma cópia vai para as Fotografias ou para Ficheiros › No meu iPhone › EdgeDrop.
 - **Android**: recebe mesmo com a app fechada, com uma pequena notificação. As fotos e os vídeos vão para *Pictures/EdgeDrop*, o resto para *Download/EdgeDrop*.
 
@@ -96,11 +108,11 @@ No Mac, o EdgeDrop funciona com a [Lagoon](https://github.com/jpclopes99/Lagoon)
 
 ## Privacidade e segurança
 
-Sem conta, sem servidores e sem estatísticas de utilização. Os ficheiros vão diretamente de um dispositivo para o outro pela rede local, nunca pela internet. O emparelhamento usa um código de seis dígitos; a chave fica no Porta-chaves (no Android, cifrada com uma chave do Android Keystore). Todas as ligações são autenticadas e cifradas (ChaCha20-Poly1305) e cada ficheiro recebido é verificado com SHA-256.
+Sem conta, sem servidores e sem estatísticas de utilização. Os ficheiros vão diretamente de um dispositivo para o outro pela rede local, nunca pela internet. O emparelhamento usa um código de seis dígitos; a chave fica no Porta-chaves (no Android, cifrada com uma chave do Android Keystore; no Windows, cifrada para a tua conta com a DPAPI). Todas as ligações são autenticadas e cifradas (ChaCha20-Poly1305) e cada ficheiro recebido é verificado com SHA-256.
 
 ## Créditos
 
-As apps de Mac, iPhone e iPad usam só frameworks da Apple. A app Android usa Android Jetpack, Kotlin, kotlinx, JetBrains Annotations, Guava e JSpecify (Apache 2.0) e Bouncy Castle (MIT). Os textos completos estão na app: **Definições de ligação → Créditos e licenças**.
+As apps de Mac, iPhone e iPad usam só frameworks da Apple. A app Android usa Android Jetpack, Kotlin, kotlinx, JetBrains Annotations, Guava e JSpecify (Apache 2.0) e Bouncy Castle (MIT). Os textos completos estão na app: **Definições de ligação → Créditos e licenças**. A app de Windows usa .NET, Avalonia, SkiaSharp e Bouncy Castle (MIT) e Skia e ANGLE (BSD); os textos estão em **Licenças**, na janela da app.
 
 ## Sugestões e problemas
 
